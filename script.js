@@ -346,7 +346,7 @@ function showRestPopup() {
     popupIcon.textContent = "🌿";
 
     popupTitle.textContent =
-        "Aqsa, it's time to rest! 💜";
+        "It's time to rest! 💜";
 
     popupMessage.textContent =
         "You did your work. Now give your brain and body a proper little break. Breathe, stretch, drink some water, and enjoy your rest.";
@@ -367,7 +367,7 @@ function showWorkPopup() {
     popupIcon.textContent = "✨";
 
     popupTitle.textContent =
-        "Aqsa, it's time to work! 🩵";
+        "It's time to work! 🩵";
 
     popupMessage.textContent =
         "Your break is over. Take a deep breath, get comfortable, and let's make this next work session count!";
