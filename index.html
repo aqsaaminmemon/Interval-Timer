@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interval Timer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Interval Timer</h1>
+
+        <!-- TIMER CIRCLE -->
+        <div class="timer-circle">
+            <div id="timer">00:00:00</div>
+        </div>
+
+        <!-- CURRENT MODE -->
+        <h2 id="mode">Ready</h2>
+
+
+        <!-- WORK AND REST SETTINGS -->
+        <div class="time-settings">
+
+            <!-- WORK TIME -->
+            <div class="time-setting">
+
+                <h3>💪 Work Time</h3>
+
+                <div class="time-inputs">
+
+                    <div>
+                        <input
+                            type="number"
+                            id="workHours"
+                            value="0"
+                            min="0"
+                        >
+                        <span>Hours</span>
+                    </div>
+
+                    <div>
+                        <input
+                            type="number"
+                            id="workMinutes"
+                            value="0"
+                            min="0"
+                            max="59"
+                        >
+                        <span>Minutes</span>
+                    </div>
+
+                    <div>
+                        <input
+                            type="number"
+                            id="workSeconds"
+                            value="0"
+                            min="0"
+                            max="59"
+                        >
+                        <span>Seconds</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- REST TIME -->
+            <div class="time-setting">
+
+                <h3>🌿 Rest Time</h3>
+
+                <div class="time-inputs">
+
+                    <div>
+                        <input
+                            type="number"
+                            id="restHours"
+                            value="0"
+                            min="0"
+                        >
+                        <span>Hours</span>
+                    </div>
+
+                    <div>
+                        <input
+                            type="number"
+                            id="restMinutes"
+                            value="0"
+                            min="0"
+                            max="59"
+                        >
+                        <span>Minutes</span>
+                    </div>
+
+                    <div>
+                        <input
+                            type="number"
+                            id="restSeconds"
+                            value="0"
+                            min="0"
+                            max="59"
+                        >
+                        <span>Seconds</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- BUTTONS -->
+        <div class="buttons">
+
+            <button id="startBtn" type="button">
+                ▶ Start
+            </button>
+
+            <button id="stopBtn" type="button">
+                ⏸ Stop
+            </button>
+
+            <button id="resetBtn" type="button">
+                ↻ Reset
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         CUSTOM POPUP
+    ========================================== -->
+
+    <div id="popupOverlay" class="popup-overlay">
+
+        <div class="popup">
+
+            <!-- CLOSE BUTTON -->
+            <button
+                id="closePopup"
+                class="close-popup"
+                type="button"
+            >
+                ×
+            </button>
+
+            <!-- ICON -->
+            <div
+                id="popupIcon"
+                class="popup-icon"
+            >
+                🌸
+            </div>
+
+            <!-- TITLE -->
+            <h2 id="popupTitle">
+                It's time!
+            </h2>
+
+            <!-- MESSAGE -->
+            <p id="popupMessage">
+                You've got this!
+            </p>
+
+            <!-- QUOTE -->
+            <div class="popup-quote">
+
+                <p id="popupQuote">
+                    Small steps every day create
+                    big results.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
